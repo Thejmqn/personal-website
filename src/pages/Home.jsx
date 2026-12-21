@@ -19,7 +19,7 @@ export default function Home() {
         <p>
           Professionally, I have worked as a software developer for the past four years at various companies. I have a passion for software development,
           system design, and especially network and Internet architecture. I also have a deep interest in other engineering disciplines, such as Civil and Transportation Engineering. 
-          To see some of my past projects, please review my <Link to="/work/resume">Resume</Link> or the <Link to="/work">Past Work</Link> page.
+          To see some of my past projects, please review my Resume or the <Link to="/work">Past Work</Link> page.
         </p>
         <p>
             On the personal side of things, I have interests in a wide range of topics subjects from sports to politics to music to design, and many more. 
