@@ -4,6 +4,7 @@ import stormwater from "./ohill/stormwater.jpg";
 import phishing from "./domains/phishing.jpg";
 import silverball from "./pinball/silverball.jpg";
 import delta from "./buildings/delta.png";
+import maintenance from "./qr/maintenance.jpg";
 import reduction from "./bank/reduction.png";
 import comparison from "./bsharp/comparison.png";
 import poster from "./pbp/poster.png";
@@ -11,6 +12,10 @@ import nvidia from "./nvidia/nvidia.png";
 import mafia from "./mafia/mafia.png";
 import bank from "./bank/reduction.png";
 import telecom from "./telecom/telecom.png";
+import mpr from "./cavs/mpr.png";
+import agencies from "./commonsrmvp/agencies.png";
+import escooter from "./prospectus/escooter.png";
+import intersection from "./signal/intersection.png";
 import CodesPage from "./codes/CodesPage";
 import SmartBuildingsPage from "./buildings/SmartBuildingsPage";
 import GhostsPage from "./ghosts/GhostsPage";
@@ -23,6 +28,11 @@ import BSharpPage from "./bsharp/BSharpPage";
 import TelecomPage from "./telecom/TelecomPage";
 import BankPage from "./bank/BankPage";
 import MafiaPage from "./mafia/MafiaPage";
+import QRPage from "./qr/QRPage";
+import CAVPage from "./cavs/CAVPage";
+import ProspectusPage from "./prospectus/ProspectusPage";
+import CommonSRMVPPage from "./commonsrmvp/CommonSRMVPPage";
+import SignalPage from "./signal/SignalPage";
 
 const work_list = [
   {
@@ -32,6 +42,22 @@ const work_list = [
     image: delta,
     link: "smart",
     element: <SmartBuildingsPage />
+  },
+  {
+    id: "qr-codes",
+    title: "QR Code Fingerprinting",
+    summary: "Combining QR codes with device fingerprinting to demonstrate a real-world tracking application.",
+    image: maintenance,
+    link: "qr",
+    element: <QRPage />
+  },
+  {
+    id: "common-sr-mvp",
+    title: "CommonSR API MVP for Service Requests",
+    summary: "An MVP example demonstrating a standardized format and API for municipal service requests.",
+    image: agencies,
+    link: "commonsrmvp",
+    element: <CommonSRMVPPage />
   },
   {
     id: "uva-codes",
@@ -64,6 +90,14 @@ const work_list = [
     image: phishing,
     link: "domains",
     element: <DomainsPage />
+  },
+  {
+    id: "cavs",
+    title: "Connected and Autonomous Vehicles",
+    summary: "Discussing the effectiveness of cruise control for Connected and Autonomous Vehicle (CAVs).",
+    image: mpr,
+    link: "cavs",
+    element: <CAVPage />
   },
   {
     id: "pinball",
@@ -112,6 +146,22 @@ const work_list = [
     image: bank,
     link: "bank",
     element: <BankPage />
+  },
+  {
+    id: "signal",
+    title: "Signal Timing and Coordination",
+    summary: "An example project testing three methods for optimizing a traffic signal on McIntire Road.",
+    image: intersection,
+    link: "signal",
+    element: <SignalPage />
+  },
+  {
+    id: "prospectus",
+    title: "E-Scooter Prospectus",
+    summary: "A prospectus outlining the future E-Scooter survey project, to document public perception of E-Scooter policies.",
+    image: escooter,
+    link: "prospectus",
+    element: <ProspectusPage />
   },
   {
     id: "telecom",

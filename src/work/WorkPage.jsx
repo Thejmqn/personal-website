@@ -68,9 +68,12 @@ export default function WorkPage({
 
           case "pdf":
             return (
-              <div key={index} className="work-media-container work-pdf-container">
-                <iframe src={section.src} title={section.title || `${title} PDF`} />
-              </div>
+              <figure key={index} className="work-figure">
+                <div className="work-media-container work-pdf-container">
+                  <iframe src={section.src} title={section.title || `${title} PDF`} />
+                </div>
+                {section.title && <figcaption>{section.title}</figcaption>}
+              </figure>
             );
 
           case "iframe":
