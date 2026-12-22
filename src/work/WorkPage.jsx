@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import PdfViewer from "../tools/PdfViewer";
 import "./work_page.css";
 
 export default function WorkPage({
@@ -69,9 +70,7 @@ export default function WorkPage({
           case "pdf":
             return (
               <figure key={index} className="work-figure">
-                <div className="work-media-container work-pdf-container">
-                  <iframe src={section.src} title={section.title || `${title} PDF`} />
-                </div>
+                <PdfViewer src={section.src} title={section.title || `${title} PDF`} />
                 {section.title && <figcaption>{section.title}</figcaption>}
               </figure>
             );

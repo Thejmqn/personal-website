@@ -5,6 +5,8 @@ import Navbar from "./tools/Navbar.jsx";
 import Home from "./pages/Home.jsx";
 import Notes from "./pages/Notes.jsx";
 import notes_list from "./notes/notes_list.jsx";
+import pdfSources from "./notes/pdfSources.json";
+import PdfViewer from "./tools/PdfViewer.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import Contact from "./pages/Contact.jsx";
 import Work from "./pages/Work.jsx";
@@ -46,6 +48,14 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
           <Route path="/" element={<Home />} />
           <Route path="/notes" element={<Notes />} />
+          {Object.entries(pdfSources).map(([id, source]) => (
+            <Route key={id} path={`/pdf/${id}`} element={
+              <div className="note-container">
+                <h1>{source.title}</h1>
+                <PdfViewer {...source} />
+              </div>
+            } />
+          ))}
           <Route path="/work" element={<Work />} />
           <Route path="/misc" element={<Placeholder title="Misc" />} />
           <Route path="/contact" element={<Contact darkMode={isDarkMode}/>} />

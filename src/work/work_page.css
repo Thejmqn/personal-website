@@ -142,10 +142,6 @@
   border: 0;
 }
 
-.work-pdf-container {
-  aspect-ratio: 4 / 3;
-}
-
 body.dark-mode .work-article-container {
   color: #e6e6e6;
 }

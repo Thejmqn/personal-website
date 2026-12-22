@@ -1,0 +1,14 @@
+{
+  "walkability": {
+    "title": "Sudley Road Walkability Assessment",
+    "src": "https://eservice.pwcgov.org/planning/documents/SudleyRoadTAP/Walkability%20Assessment%20-%20Sudley%20Road.pdf"
+  },
+  "bikeability": {
+    "title": "Sudley Road Bikeability Assessment",
+    "src": "https://eservice.pwcgov.org/planning/documents/SudleyRoadTAP/Bikeability%20Assessment%20-%20Sudley%20Road.pdf"
+  },
+  "health-insurers": {
+    "title": "Private Equity and Health Insurers Acquire More Physicians than Hospitals",
+    "src": "https://www.aha.org/system/files/media/file/2023/06/Private-Equity-and-Health-Insurers-Acquire-More-Physicians-than-Hospitals-Infographic.pdf"
+  }
+}
