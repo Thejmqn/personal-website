@@ -11,7 +11,7 @@ export default function PdfViewer({ src, title }) {
         <PdfDocument key={src} src={src} />
       </Suspense>
       <a href={src} download={!external} target="_blank" rel="noopener noreferrer">
-        {external ? "Open original PDF" : "Download PDF"}
+        {external ? "Open original PDF" : "Expand PDF"}
       </a>
     </section>
   );
