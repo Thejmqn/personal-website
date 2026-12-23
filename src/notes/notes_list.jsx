@@ -21,6 +21,8 @@ import vissim from "./18/vissim.jpg";
 import national from "./19/national.jpg";
 import rio from "./20/rio.jpg";
 import fork from "./21/fork.jpg";
+import ineligible from "./22/ineligible.jpg";
+import menu from "./23/menu.jpg";
 import Note1 from "./1/note1";
 import Note2 from "./2/Note2";
 import Note3 from "./3/note3";
@@ -42,6 +44,8 @@ import Note18 from "./18/Note18";
 import Note19 from "./19/Note19";
 import Note20 from "./20/Note20";
 import Note21 from "./21/Note21";
+import Note22 from "./22/Note22";
+import Note23 from "./23/Note23";
 
 const notes_list = [
     {
@@ -241,6 +245,24 @@ const notes_list = [
       date: "August 23rd, 2026",
       element: <Note21 />,
       tags: ["UVA", "Sports"]
+    },
+    {
+      title: "Eligible Until Proven Guilty",
+      preview: "A recent dispute over eligibility in a music program follows a historical trend of eligibility disputes across unexpected fields. ",
+      image: ineligible,
+      link: "ineligible",
+      date: "October 25th, 2026",
+      element: <Note22 />,
+      tags: ["Personal", "Misc"]
+    },
+    {
+      title: "A Dinner at El Pareto",
+      preview: "A Mexican restaurant's menu has options that are seem objectively better than others. Where else can we find this phenomenon?",
+      image: menu,
+      link: "pareto",
+      date: "December 20th, 2026",
+      element: <Note23 />,
+      tags: ["Personal", "Misc"]
     }
 ];
 
