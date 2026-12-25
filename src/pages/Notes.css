@@ -61,7 +61,8 @@
 }
 
 .note-preview {
-  display: block;
+  display: flex;
+  flex-direction: column;
   background-color: var(--card-bg);
   color: inherit;
   border-radius: 12px;
@@ -87,6 +88,30 @@
 .note-preview h3 {
   margin: 0.5rem 0;
   font-size: 1.2rem;
+}
+
+.note-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.note-footer .note-date {
+  margin: 0;
+}
+
+.note-footer .note-star {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.note-star {
+  color: #b8860b;
+}
+
+body.dark-mode .note-star {
+  color: #ffcc00;
 }
 
 .note-preview p {

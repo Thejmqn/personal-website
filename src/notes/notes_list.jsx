@@ -55,6 +55,7 @@ const notes_list = [
       link: "intro",
       date: "May 18th, 2025",
       element: <Note0 />,
+      featured: false,
       tags: ["Personal", "Misc"]
     },
     {
@@ -64,6 +65,7 @@ const notes_list = [
       link: "pope",
       date: "June 1st, 2025",
       element: <Note1 />,
+      featured: false,
       tags: ["Politics"]
     },
     {
@@ -73,6 +75,7 @@ const notes_list = [
       link: "baseball",
       date: "June 15th, 2025",
       element: <Note2 />,
+      featured: true,
       tags: ["Sports", "Technology"]
     },
     {
@@ -82,6 +85,7 @@ const notes_list = [
       link: "jim",
       date: "June 29th, 2025",
       element: <Note3 />,
+      featured: false,
       tags: ["UVA", "Politics"]
     },
     {
@@ -91,6 +95,7 @@ const notes_list = [
       link: "anthem",
       date: "July 13th, 2025",
       element: <Note4 />,
+      featured: false,
       tags: ["Politics", "Music"]
     },
     {
@@ -100,6 +105,7 @@ const notes_list = [
       link: "concert",
       date: "July 27th, 2025",
       element: <Note5 />,
+      featured: false,
       tags: ["Personal", "Music"]
     },
     {
@@ -109,6 +115,7 @@ const notes_list = [
       link: "sudley",
       date: "August 10th, 2025",
       element: <Note6 />,
+      featured: false,
       tags: ["Engineering", "Video"]
     },
     {
@@ -118,6 +125,7 @@ const notes_list = [
       link: "elliott",
       date: "August 24th, 2025",
       element: <Note7 />,
+      featured: false,
       tags: ["UVA", "Sports"]
     },
     {
@@ -127,6 +135,7 @@ const notes_list = [
       link: "tunnel",
       date: "September 14th, 2025",
       element: <Note8 />,
+      featured: false,
       tags: ["UVA", "Video", "Misc"]
     },
     {
@@ -136,6 +145,7 @@ const notes_list = [
       link: "letter",
       date: "October 5th, 2025",
       element: <Note9 />,
+      featured: false,
       tags: ["UVA", "Engineering", "Misc"]
     },
     {
@@ -145,6 +155,7 @@ const notes_list = [
       link: "band",
       date: "November 2nd, 2025",
       element: <Note10 />,
+      featured: false,
       tags: ["UVA", "Music", "Personal", "Video"]
     },
     {
@@ -154,6 +165,7 @@ const notes_list = [
       link: "subsystem",
       date: "November 23rd, 2025",
       element: <Note11 />,
+      featured: true,
       tags: ["Technology", "UVA"]
     },
     {
@@ -163,6 +175,7 @@ const notes_list = [
       link: "mckinsey",
       date: "December 21st, 2025",
       element: <Note12 />,
+      featured: false,
       tags: ["UVA", "Politics"]
     },
     {
@@ -172,6 +185,7 @@ const notes_list = [
       link: "march",
       date: "January 25th, 2026",
       element: <Note13 />,
+      featured: false,
       tags: ["UVA", "Music", "Video", "Personal"]
     },
     {
@@ -181,6 +195,7 @@ const notes_list = [
       link: "texting",
       date: "February 22nd, 2026",
       element: <Note14 />,
+      featured: true,
       tags: ["Technology", "Sports", "Engineering"]
     },
     {
@@ -190,6 +205,7 @@ const notes_list = [
       link: "kim",
       date: "April 19th, 2026",
       element: <Note15 />,
+      featured: true,
       tags: ["UVA", "Personal", "Sports", "Video"]
     },
     {
@@ -199,6 +215,7 @@ const notes_list = [
       link: "redistricting",
       date: "May 24th, 2026",
       element: <Note16 />,
+      featured: false,
       tags: ["Politics"]
     },
     {
@@ -208,6 +225,7 @@ const notes_list = [
       link: "datacenter",
       date: "June 7th, 2026",
       element: <Note17 />,
+      featured: false,
       tags: ["Personal", "Video", "Misc"]
     },
     {
@@ -217,6 +235,7 @@ const notes_list = [
       link: "traffic",
       date: "June 28th, 2026",
       element: <Note18 />,
+      featured: false,
       tags: ["Engineering"]
     },
     {
@@ -226,6 +245,7 @@ const notes_list = [
       link: "national",
       date: "July 19th, 2026",
       element: <Note19 />,
+      featured: false,
       tags: ["Sports", "Technology"]
     },
     {
@@ -235,6 +255,7 @@ const notes_list = [
       link: "rio",
       date: "August 9th, 2026",
       element: <Note20 />,
+      featured: false,
       tags: ["Misc"]
     },
     {
@@ -244,6 +265,7 @@ const notes_list = [
       link: "gridiron",
       date: "August 23rd, 2026",
       element: <Note21 />,
+      featured: false,
       tags: ["UVA", "Sports"]
     },
     {
@@ -253,6 +275,7 @@ const notes_list = [
       link: "ineligible",
       date: "October 25th, 2026",
       element: <Note22 />,
+      featured: false,
       tags: ["UVA", "Sports", "Politics", "Music"]
     },
     {
@@ -262,6 +285,7 @@ const notes_list = [
       link: "pareto",
       date: "December 20th, 2026",
       element: <Note23 />,
+      featured: true,
       tags: ["Technology", "Sports", "Personal", "Misc"]
     }
 ];
