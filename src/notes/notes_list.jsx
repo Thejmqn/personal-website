@@ -248,12 +248,12 @@ const notes_list = [
     },
     {
       title: "Eligible Until Proven Guilty",
-      preview: "A recent dispute over eligibility in a music program follows a historical trend of eligibility disputes across unexpected fields. ",
+      preview: "UVA's history of eligibility disputes follows a trend of questions over participation across many unexpected fields. ",
       image: ineligible,
       link: "ineligible",
       date: "October 25th, 2026",
       element: <Note22 />,
-      tags: ["Personal", "Misc"]
+      tags: ["UVA", "Sports", "Politics", "Music"]
     },
     {
       title: "A Dinner at El Pareto",
@@ -262,7 +262,7 @@ const notes_list = [
       link: "pareto",
       date: "December 20th, 2026",
       element: <Note23 />,
-      tags: ["Personal", "Misc"]
+      tags: ["Technology", "Sports", "Personal", "Misc"]
     }
 ];
 
